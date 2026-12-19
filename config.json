@@ -18,7 +18,7 @@
     ]
   },
   "report": {
-    "template_file": "ERM 印尼安全组周报数据 (6.25-7.1).xlsx",
+    "template_file": "ERM 印尼安全组周报数据 (10.15-10.21).xlsx",
     "output_dir": "output",
     "filename_pattern": "ERM 印尼安全组周报数据 ({start_m}.{start_d}-{end_m}.{end_d}).xlsx",
     "download_photos": true,
